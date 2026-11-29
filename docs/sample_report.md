@@ -1,6 +1,6 @@
 # PerpScope Daily
 
-Date: 2026-11-28
+Date: 2026-11-29
 
 > Research support only. This report does not provide financial advice. N/A means the metric was not reliably available; it is never silently estimated.
 
@@ -10,19 +10,18 @@ Date: 2026-11-28
 - Aster: 3/4 core snapshot metrics are currently verified.
 - Hyperliquid: Price increased faster than volume, revenue; this is a metric-specific divergence, not a claim about all fundamentals.
 - Aster: Price increased faster than volume; this is a metric-specific divergence, not a claim about all fundamentals.
-- Aster: Aster is gaining relative trading activity share against Hyperliquid.
 
 ## Perp Market Snapshot
 
 | Metric | Hyperliquid | Aster |
 |---|---:|---:|
-| 24h Volume | $5.14B | $1.57B |
-| 7d Volume | $40.13B | $12.11B |
-| 30d Volume | $199.97B | $56.15B |
-| Standardized OI | $5.10B | $1.08B |
-| Official API OI | $5.98B | N/A |
-| Perp 24h Fees | $3.56M | $140.09K |
-| Perp 24h Revenue | $2.62M | N/A |
+| 24h Volume | $2.11B | $626.15M |
+| 7d Volume | $37.29B | $11.43B |
+| 30d Volume | $187.31B | $53.91B |
+| Standardized OI | $5.12B | $1.06B |
+| Official API OI | $6.04B | N/A |
+| Perp 24h Fees | $1.48M | $77.08K |
+| Perp 24h Revenue | $1.24M | N/A |
 
 7d/30d volume is a daily-sampled estimate requiring one official rolling-24h observation for every consecutive UTC date. Sampling times may differ; it is not an exact calendar-volume reconstruction. Any missing day keeps the metric N/A.
 
@@ -30,12 +29,12 @@ Date: 2026-11-28
 
 | Metric | Hyperliquid | Aster |
 |---|---:|---:|
-| Parent-protocol TVL | $7.32B | $705.47M |
-| Perps-linked Holder Revenue (24h) | $2.62M | N/A |
-| Parent/Token Holder Revenue (24h) | N/A | $94.86K |
-| Token Price | $63.99 | $0.50 |
-| Market Cap | $15.21B | $1.28B |
-| FDV | $60.78B | $3.89B |
+| Parent-protocol TVL | $7.30B | $692.95M |
+| Perps-linked Holder Revenue (24h) | $1.24M | N/A |
+| Parent/Token Holder Revenue (24h) | N/A | $89.78K |
+| Token Price | $63.12 | $0.49 |
+| Market Cap | $15B | $1.27B |
+| FDV | $59.95B | $3.85B |
 
 Holder revenue is a value-capture metric, not a perp operating-margin metric. Aster's available value is parent-protocol scope and may include non-perp products.
 Hyperliquid and Aster holder-revenue multiples have different scopes and should not be compared directly.
@@ -43,23 +42,23 @@ Hyperliquid and Aster holder-revenue multiples have different scopes and should 
 ## Relative Position
 
 - **Scope: Pairwise comparison between Hyperliquid and Aster—not global Perp DEX market share.**
-- Hyperliquid has 76.5% of combined Hyperliquid+Aster 24h volume; Aster has 23.5%.
-- Hyperliquid has 82.5% of combined measured OI; Aster has 17.5%.
+- Hyperliquid has 77.2% of combined Hyperliquid+Aster 24h volume; Aster has 22.8%.
+- Hyperliquid has 82.8% of combined measured OI; Aster has 17.2%.
 - OI share uses the same standardized DefiLlama open-interest dataset for both protocols. Official Hyperliquid OI is shown only as a cross-check.
 
 ## Hyperliquid Thesis Update
 
 ### Growth
-**Fact:** Perp 24h volume is $5.14B. 7d volume is $40.13B; 30d volume is $199.97B.
+**Fact:** Perp 24h volume is $2.11B. 7d volume is $37.29B; 30d volume is $187.31B.
 
 ### Liquidity / OI
-**Fact:** Standardized perp OI is $5.10B; Volume/OI is 1.01x.
+**Fact:** Standardized perp OI is $5.12B; Volume/OI is 0.41x.
 
 ### Monetization
-**Fact:** Perp 24h fees are $3.56M and perp protocol revenue is $2.62M. Fees/Volume is 0.069%.
+**Fact:** Perp 24h fees are $1.48M and perp protocol revenue is $1.24M. Fees/Volume is 0.070%.
 
 ### Token Value Capture
-**Fact:** Market cap is $15.21B. Market Cap / 30D Revenue Run-Rate is 16.15x; Market Cap / 30D Perps-linked Holder Revenue Run-Rate is 16.15x.
+**Fact:** Market cap is $15B. Market Cap / 30D Revenue Run-Rate is 16.66x; Market Cap / 30D Perps-linked Holder Revenue Run-Rate is 16.66x.
 
 **Unknown:** A run-rate is not trailing-twelve-month revenue and does not establish durable token value capture.
 
@@ -78,16 +77,16 @@ At least two core fundamentals declined by more than 10% over the comparable per
 ## Aster Thesis Update
 
 ### Growth
-**Fact:** Perp 24h volume is $1.57B. 7d volume is $12.11B; 30d volume is $56.15B.
+**Fact:** Perp 24h volume is $626.15M. 7d volume is $11.43B; 30d volume is $53.91B.
 
 ### Liquidity / OI
-**Fact:** Standardized perp OI is $1.08B; Volume/OI is 1.46x.
+**Fact:** Standardized perp OI is $1.06B; Volume/OI is 0.59x.
 
 ### Monetization
-**Fact:** Perp 24h fees are $140.09K and perp protocol revenue is N/A. Fees/Volume is 0.009%.
+**Fact:** Perp 24h fees are $77.08K and perp protocol revenue is N/A. Fees/Volume is 0.012%.
 
 ### Token Value Capture
-**Fact:** Market cap is $1.28B. Market Cap / 30D Revenue Run-Rate is N/A; Market Cap / 30D Parent/Token Holder Revenue Run-Rate is 37.64x.
+**Fact:** Market cap is $1.27B. Market Cap / 30D Revenue Run-Rate is N/A; Market Cap / 30D Parent/Token Holder Revenue Run-Rate is 36.97x.
 
 **Unknown:** A run-rate is not trailing-twelve-month revenue and does not establish durable token value capture.
 
@@ -105,9 +104,8 @@ The available core metrics do not show a broad directional move.
 
 ## Key Signals
 
-- **🟡 Watch — Hyperliquid: Price outpaces selected fundamentals.** **Fact:** 7D price +9.4%; volume -58.7%, OI -0.3%, revenue -37.4%. **Interpretation:** Price increased faster than volume, revenue; this is a metric-specific divergence, not a claim about all fundamentals.
-- **🟡 Watch — Aster: Price outpaces selected fundamentals.** **Fact:** 7D price +3.5%; volume -51.9%, OI +3.8%. **Interpretation:** Price increased faster than volume; this is a metric-specific divergence, not a claim about all fundamentals.
-- **🟢 Positive — Aster: Aster is gaining pairwise volume share.** **Fact:** Aster pairwise share changed +2.6 percentage points over 7d. **Interpretation:** Aster is gaining relative trading activity share against Hyperliquid.
+- **🟡 Watch — Hyperliquid: Price outpaces selected fundamentals.** **Fact:** 7D price +5.3%; volume -57.3%, OI -1.7%, revenue -60.4%. **Interpretation:** Price increased faster than volume, revenue; this is a metric-specific divergence, not a claim about all fundamentals.
+- **🟡 Watch — Aster: Price outpaces selected fundamentals.** **Fact:** 7D price +1.6%; volume -52.2%, OI -0.8%. **Interpretation:** Price increased faster than volume; this is a metric-specific divergence, not a claim about all fundamentals.
 
 ## Data Gaps
 
@@ -126,7 +124,7 @@ The available core metrics do not show a broad directional move.
 - Missing one side of a comparison makes both pairwise shares N/A; missing values are never treated as zero.
 - Run-rate annualization assumes the recent 30D period repeats and is not equivalent to trailing twelve-month revenue.
 
-- Hyperliquid official OI differs from standardized OI by +17.1%. The standardized figure is used only for pairwise share; the discrepancy is not silently reconciled.
+- Hyperliquid official OI differs from standardized OI by +18.0%. The standardized figure is used only for pairwise share; the discrepancy is not silently reconciled.
 
 ## What To Watch Next
 
@@ -138,17 +136,17 @@ The available core metrics do not show a broad directional move.
 
 ## Sources
 
-- **Hyperliquid official API** — scope: `perps_specific`; dataset: `metaAndAssetCtxs`; fetched 2026-11-28T08:02:05.732231+00:00. Used for: Hyperliquid.volume_24h, Hyperliquid.official_open_interest. Endpoint: `https://api.hyperliquid.xyz/info`. Method: Default/first Hyperliquid perp dex only (no dex parameter). 24h notional volume is summed across its active assets; official OI is openInterest × markPx. HIP-3 builder-deployed perp dexes are not aggregated.
-- **DefiLlama** — scope: `parent_protocol`; dataset: `hyperliquid`; fetched 2026-11-28T08:02:09.273900+00:00. Used for: Hyperliquid.tvl. Endpoint: `https://api.llama.fi/protocol/hyperliquid`. Method: Latest parent-protocol TVL reported by DefiLlama.
-- **DefiLlama** — scope: `perps_specific`; dataset: `hyperliquid-perps`; fetched 2026-11-28T08:02:09.273935+00:00. Used for: Hyperliquid.fees_24h, Hyperliquid.fees_7d, Hyperliquid.fees_30d. Endpoint: `https://api.llama.fi/summary/fees/hyperliquid-perps?dataType=dailyFees`. Method: DefiLlama dailyFees for the standalone hyperliquid-perps dataset.
-- **DefiLlama** — scope: `perps_specific`; dataset: `hyperliquid-perps`; fetched 2026-11-28T08:02:09.273956+00:00. Used for: Hyperliquid.revenue_24h, Hyperliquid.revenue_7d, Hyperliquid.revenue_30d. Endpoint: `https://api.llama.fi/summary/fees/hyperliquid-perps?dataType=dailyRevenue`. Method: DefiLlama dailyRevenue for the standalone hyperliquid-perps dataset.
-- **DefiLlama** — scope: `perps_specific`; dataset: `hyperliquid-perps`; fetched 2026-11-28T08:02:09.273976+00:00. Used for: Hyperliquid.holder_revenue_24h, Hyperliquid.holder_revenue_7d, Hyperliquid.holder_revenue_30d. Endpoint: `https://api.llama.fi/summary/fees/hyperliquid-perps?dataType=dailyHoldersRevenue`. Method: DefiLlama dailyHoldersRevenue for the standalone hyperliquid-perps dataset.
-- **DefiLlama** — scope: `perps_specific`; dataset: `open-interest`; fetched 2026-11-28T08:02:16.374580+00:00. Used for: Hyperliquid.open_interest, Aster.open_interest. Endpoint: `https://api.llama.fi/overview/open-interest`. Method: Standardized provider dataset used for cross-protocol OI comparison.
-- **CoinGecko** — scope: `token_level`; dataset: `coins/markets`; fetched 2026-11-28T08:02:16.890650+00:00. Used for: Hyperliquid.token_price, Hyperliquid.market_cap, Hyperliquid.fdv, Aster.token_price, Aster.market_cap, Aster.fdv. Endpoint: `https://api.coingecko.com/api/v3/coins/markets`. Method: USD token market data using the configured CoinGecko coin ID.
-- **Aster official API** — scope: `perps_specific`; dataset: `Futures V3 24hr ticker`; fetched 2026-11-28T08:02:06.243723+00:00. Used for: Aster.volume_24h. Endpoint: `https://fapi.asterdex.com/fapi/v3/ticker/24hr`. Method: 24h quote volume summed across active, non-TEST perpetual markets.
-- **DefiLlama** — scope: `parent_protocol`; dataset: `aster`; fetched 2026-11-28T08:02:15.325078+00:00. Used for: Aster.tvl. Endpoint: `https://api.llama.fi/protocol/aster`. Method: Latest parent-protocol TVL reported by DefiLlama.
-- **DefiLlama** — scope: `perps_specific`; dataset: `aster-perps`; fetched 2026-11-28T08:02:15.325112+00:00. Used for: Aster.fees_24h, Aster.fees_7d, Aster.fees_30d. Endpoint: `https://api.llama.fi/summary/fees/aster-perps?dataType=dailyFees`. Method: DefiLlama dailyFees for the standalone aster-perps dataset.
-- **DefiLlama** — scope: `parent_protocol`; dataset: `aster`; fetched 2026-11-28T08:02:15.325126+00:00. Used for: Aster.holder_revenue_24h, Aster.holder_revenue_7d, Aster.holder_revenue_30d. Endpoint: `https://api.llama.fi/summary/fees/aster?dataType=dailyHoldersRevenue`. Method: Combined parent-protocol holder revenue; may include perps and non-perps products.
+- **Hyperliquid official API** — scope: `perps_specific`; dataset: `metaAndAssetCtxs`; fetched 2026-11-29T07:41:24.771230+00:00. Used for: Hyperliquid.volume_24h, Hyperliquid.official_open_interest. Endpoint: `https://api.hyperliquid.xyz/info`. Method: Default/first Hyperliquid perp dex only (no dex parameter). 24h notional volume is summed across its active assets; official OI is openInterest × markPx. HIP-3 builder-deployed perp dexes are not aggregated.
+- **DefiLlama** — scope: `parent_protocol`; dataset: `hyperliquid`; fetched 2026-11-29T07:41:26.630194+00:00. Used for: Hyperliquid.tvl. Endpoint: `https://api.llama.fi/protocol/hyperliquid`. Method: Latest parent-protocol TVL reported by DefiLlama.
+- **DefiLlama** — scope: `perps_specific`; dataset: `hyperliquid-perps`; fetched 2026-11-29T07:41:26.630227+00:00. Used for: Hyperliquid.fees_24h, Hyperliquid.fees_7d, Hyperliquid.fees_30d. Endpoint: `https://api.llama.fi/summary/fees/hyperliquid-perps?dataType=dailyFees`. Method: DefiLlama dailyFees for the standalone hyperliquid-perps dataset.
+- **DefiLlama** — scope: `perps_specific`; dataset: `hyperliquid-perps`; fetched 2026-11-29T07:41:26.630248+00:00. Used for: Hyperliquid.revenue_24h, Hyperliquid.revenue_7d, Hyperliquid.revenue_30d. Endpoint: `https://api.llama.fi/summary/fees/hyperliquid-perps?dataType=dailyRevenue`. Method: DefiLlama dailyRevenue for the standalone hyperliquid-perps dataset.
+- **DefiLlama** — scope: `perps_specific`; dataset: `hyperliquid-perps`; fetched 2026-11-29T07:41:26.630268+00:00. Used for: Hyperliquid.holder_revenue_24h, Hyperliquid.holder_revenue_7d, Hyperliquid.holder_revenue_30d. Endpoint: `https://api.llama.fi/summary/fees/hyperliquid-perps?dataType=dailyHoldersRevenue`. Method: DefiLlama dailyHoldersRevenue for the standalone hyperliquid-perps dataset.
+- **DefiLlama** — scope: `perps_specific`; dataset: `open-interest`; fetched 2026-11-29T07:41:31.962990+00:00. Used for: Hyperliquid.open_interest, Aster.open_interest. Endpoint: `https://api.llama.fi/overview/open-interest`. Method: Standardized provider dataset used for cross-protocol OI comparison.
+- **CoinGecko** — scope: `token_level`; dataset: `coins/markets`; fetched 2026-11-29T07:41:32.181029+00:00. Used for: Hyperliquid.token_price, Hyperliquid.market_cap, Hyperliquid.fdv, Aster.token_price, Aster.market_cap, Aster.fdv. Endpoint: `https://api.coingecko.com/api/v3/coins/markets`. Method: USD token market data using the configured CoinGecko coin ID.
+- **Aster official API** — scope: `perps_specific`; dataset: `Futures V3 24hr ticker`; fetched 2026-11-29T07:41:25.487261+00:00. Used for: Aster.volume_24h. Endpoint: `https://fapi.asterdex.com/fapi/v3/ticker/24hr`. Method: 24h quote volume summed across active, non-TEST perpetual markets.
+- **DefiLlama** — scope: `parent_protocol`; dataset: `aster`; fetched 2026-11-29T07:41:31.923778+00:00. Used for: Aster.tvl. Endpoint: `https://api.llama.fi/protocol/aster`. Method: Latest parent-protocol TVL reported by DefiLlama.
+- **DefiLlama** — scope: `perps_specific`; dataset: `aster-perps`; fetched 2026-11-29T07:41:31.923809+00:00. Used for: Aster.fees_24h, Aster.fees_7d, Aster.fees_30d. Endpoint: `https://api.llama.fi/summary/fees/aster-perps?dataType=dailyFees`. Method: DefiLlama dailyFees for the standalone aster-perps dataset.
+- **DefiLlama** — scope: `parent_protocol`; dataset: `aster`; fetched 2026-11-29T07:41:31.923825+00:00. Used for: Aster.holder_revenue_24h, Aster.holder_revenue_7d, Aster.holder_revenue_30d. Endpoint: `https://api.llama.fi/summary/fees/aster?dataType=dailyHoldersRevenue`. Method: Combined parent-protocol holder revenue; may include perps and non-perps products.
 
 ## Methodology Notes
 
