@@ -1,19 +1,19 @@
 {
-  "capture_date": "2026-12-26",
-  "captured_at": "2026-12-26T06:12:15.567026+00:00",
+  "capture_date": "2026-12-27",
+  "captured_at": "2026-12-27T05:59:07.263469+00:00",
   "tables": {
     "perps": [
       {
         "metric": "24h Volume",
         "label": "24小时成交量",
-        "hyperliquid": "$4.64B",
-        "aster": "$1.38B"
+        "hyperliquid": "$2.06B",
+        "aster": "$606.01M"
       },
       {
         "metric": "7d Volume",
         "label": "7日成交量（日采样估算）",
-        "hyperliquid": "$32.54B",
-        "aster": "$9.63B"
+        "hyperliquid": "$31.68B",
+        "aster": "$9.24B"
       },
       {
         "metric": "30d Volume",
@@ -24,25 +24,25 @@
       {
         "metric": "Standardized OI",
         "label": "同源持仓量 OI",
-        "hyperliquid": "$5.56B",
-        "aster": "$819.32M"
+        "hyperliquid": "$5.60B",
+        "aster": "$823.75M"
       },
       {
         "metric": "Official API OI",
         "label": "官方持仓量（仅交叉核对）",
-        "hyperliquid": "$6.30B",
+        "hyperliquid": "$6.48B",
         "aster": "N/A"
       },
       {
         "metric": "Perp 24h Fees",
         "label": "永续业务24小时费用",
-        "hyperliquid": "$2.56M",
-        "aster": "$151.79K"
+        "hyperliquid": "$1.63M",
+        "aster": "$84.44K"
       },
       {
         "metric": "Perp 24h Revenue",
         "label": "永续业务24小时收入",
-        "hyperliquid": "$1.92M",
+        "hyperliquid": "$1.30M",
         "aster": "N/A"
       }
     ],
@@ -50,44 +50,44 @@
       {
         "metric": "Parent-protocol TVL",
         "label": "母协议TVL",
-        "hyperliquid": "$7.18B",
-        "aster": "$608.68M"
+        "hyperliquid": "$7.15B",
+        "aster": "$607.79M"
       },
       {
         "metric": "Token Price",
         "label": "Token价格",
-        "hyperliquid": "$69.00",
+        "hyperliquid": "$68.92",
         "aster": "$0.40"
       },
       {
         "metric": "Market Cap",
         "label": "流通市值",
-        "hyperliquid": "$16.21B",
-        "aster": "$1.01B"
+        "hyperliquid": "$16.20B",
+        "aster": "$1B"
       },
       {
         "metric": "FDV",
         "label": "完全稀释估值 FDV",
-        "hyperliquid": "$65.38B",
-        "aster": "$3.08B"
+        "hyperliquid": "$65.36B",
+        "aster": "$3.07B"
       }
     ]
   },
   "shares": {
     "volume": {
-      "hyperliquid": 77.06540367607317,
-      "aster": 22.934596323926833
+      "hyperliquid": 77.24055490814126,
+      "aster": 22.75944509185874
     },
     "oi": {
-      "hyperliquid": 87.15877188941454,
-      "aster": 12.841228110585472
+      "hyperliquid": 87.18316719815506,
+      "aster": 12.816832801844935
     }
   },
   "sources": [
     {
       "provider": "Hyperliquid official API",
       "endpoint": "https://api.hyperliquid.xyz/info",
-      "fetched_at": "2026-12-26T06:12:15.801570+00:00",
+      "fetched_at": "2026-12-27T05:59:07.474525+00:00",
       "scope": "perps_specific",
       "dataset": "metaAndAssetCtxs",
       "methodology": "Default/first Hyperliquid perp dex only (no dex parameter). 24h notional volume is summed across its active assets; official OI is openInterest × markPx. HIP-3 builder-deployed perp dexes are not aggregated.",
@@ -98,7 +98,7 @@
     {
       "provider": "DefiLlama",
       "endpoint": "https://api.llama.fi/protocol/hyperliquid",
-      "fetched_at": "2026-12-26T06:12:18.854477+00:00",
+      "fetched_at": "2026-12-27T05:59:11.870103+00:00",
       "scope": "parent_protocol",
       "dataset": "hyperliquid",
       "methodology": "Latest parent-protocol TVL reported by DefiLlama.",
@@ -109,7 +109,7 @@
     {
       "provider": "DefiLlama",
       "endpoint": "https://api.llama.fi/summary/fees/hyperliquid-perps?dataType=dailyFees",
-      "fetched_at": "2026-12-26T06:12:18.854490+00:00",
+      "fetched_at": "2026-12-27T05:59:11.870135+00:00",
       "scope": "perps_specific",
       "dataset": "hyperliquid-perps",
       "methodology": "DefiLlama dailyFees for the standalone hyperliquid-perps dataset.",
@@ -120,7 +120,7 @@
     {
       "provider": "DefiLlama",
       "endpoint": "https://api.llama.fi/summary/fees/hyperliquid-perps?dataType=dailyRevenue",
-      "fetched_at": "2026-12-26T06:12:18.854502+00:00",
+      "fetched_at": "2026-12-27T05:59:11.870152+00:00",
       "scope": "perps_specific",
       "dataset": "hyperliquid-perps",
       "methodology": "DefiLlama dailyRevenue for the standalone hyperliquid-perps dataset.",
@@ -131,7 +131,7 @@
     {
       "provider": "DefiLlama",
       "endpoint": "https://api.llama.fi/summary/fees/hyperliquid-perps?dataType=dailyHoldersRevenue",
-      "fetched_at": "2026-12-26T06:12:18.854515+00:00",
+      "fetched_at": "2026-12-27T05:59:11.870168+00:00",
       "scope": "perps_specific",
       "dataset": "hyperliquid-perps",
       "methodology": "DefiLlama dailyHoldersRevenue for the standalone hyperliquid-perps dataset.",
@@ -142,7 +142,7 @@
     {
       "provider": "DefiLlama",
       "endpoint": "https://api.llama.fi/overview/open-interest",
-      "fetched_at": "2026-12-26T06:12:24.602292+00:00",
+      "fetched_at": "2026-12-27T05:59:16.810067+00:00",
       "scope": "perps_specific",
       "dataset": "open-interest",
       "methodology": "Standardized provider dataset used for cross-protocol OI comparison.",
@@ -153,7 +153,7 @@
     {
       "provider": "CoinGecko",
       "endpoint": "https://api.coingecko.com/api/v3/coins/markets",
-      "fetched_at": "2026-12-26T06:12:24.804472+00:00",
+      "fetched_at": "2026-12-27T05:59:17.018238+00:00",
       "scope": "token_level",
       "dataset": "coins/markets",
       "methodology": "USD token market data using the configured CoinGecko coin ID.",
@@ -164,7 +164,7 @@
     {
       "provider": "Aster official API",
       "endpoint": "https://fapi.asterdex.com/fapi/v3/ticker/24hr",
-      "fetched_at": "2026-12-26T06:12:16.303823+00:00",
+      "fetched_at": "2026-12-27T05:59:07.946756+00:00",
       "scope": "perps_specific",
       "dataset": "Futures V3 24hr ticker",
       "methodology": "24h quote volume summed across active, non-TEST perpetual markets.",
@@ -175,7 +175,7 @@
     {
       "provider": "DefiLlama",
       "endpoint": "https://api.llama.fi/protocol/aster",
-      "fetched_at": "2026-12-26T06:12:23.715770+00:00",
+      "fetched_at": "2026-12-27T05:59:15.922119+00:00",
       "scope": "parent_protocol",
       "dataset": "aster",
       "methodology": "Latest parent-protocol TVL reported by DefiLlama.",
@@ -186,7 +186,7 @@
     {
       "provider": "DefiLlama",
       "endpoint": "https://api.llama.fi/summary/fees/aster-perps?dataType=dailyFees",
-      "fetched_at": "2026-12-26T06:12:23.715794+00:00",
+      "fetched_at": "2026-12-27T05:59:15.922146+00:00",
       "scope": "perps_specific",
       "dataset": "aster-perps",
       "methodology": "DefiLlama dailyFees for the standalone aster-perps dataset.",
@@ -197,7 +197,7 @@
     {
       "provider": "DefiLlama",
       "endpoint": "https://api.llama.fi/summary/fees/aster?dataType=dailyHoldersRevenue",
-      "fetched_at": "2026-12-26T06:12:23.715807+00:00",
+      "fetched_at": "2026-12-27T05:59:15.922160+00:00",
       "scope": "parent_protocol",
       "dataset": "aster",
       "methodology": "Combined parent-protocol holder revenue; may include perps and non-perps products.",
@@ -208,7 +208,7 @@
     {
       "provider": "DefiLlama",
       "endpoint": "https://api.llama.fi/overview/open-interest",
-      "fetched_at": "2026-12-26T06:12:24.602300+00:00",
+      "fetched_at": "2026-12-27T05:59:16.810080+00:00",
       "scope": "perps_specific",
       "dataset": "open-interest",
       "methodology": "Standardized provider dataset used for cross-protocol OI comparison.",
@@ -219,7 +219,7 @@
     {
       "provider": "CoinGecko",
       "endpoint": "https://api.coingecko.com/api/v3/coins/markets",
-      "fetched_at": "2026-12-26T06:12:24.804482+00:00",
+      "fetched_at": "2026-12-27T05:59:17.018258+00:00",
       "scope": "token_level",
       "dataset": "coins/markets",
       "methodology": "USD token market data using the configured CoinGecko coin ID.",
@@ -229,7 +229,7 @@
     }
   ],
   "tracking": {
-    "fetched_at": "2026-12-26T06:12:24.900402+00:00",
+    "fetched_at": "2026-12-27T05:59:17.149139+00:00",
     "series": {
       "Hyperliquid": {
         "fees": {
@@ -965,7 +965,8 @@
           "2026-12-22": 4108783.0,
           "2026-12-23": 2973504.0,
           "2026-12-24": 2995028.0,
-          "2026-12-25": 2556136.0
+          "2026-12-25": 2556136.0,
+          "2026-12-26": 1634081.0
         },
         "revenue": {
           "2024-12-23": 1331096.0,
@@ -1700,7 +1701,8 @@
           "2026-12-22": 3149363.0,
           "2026-12-23": 2197138.0,
           "2026-12-24": 2176882.0,
-          "2026-12-25": 1923417.0
+          "2026-12-25": 1923417.0,
+          "2026-12-26": 1297574.0
         }
       },
       "Aster": {
@@ -2961,7 +2963,8 @@
           "2026-12-22": 173826.0,
           "2026-12-23": 201987.0,
           "2026-12-24": 178359.0,
-          "2026-12-25": 151863.0
+          "2026-12-25": 151863.0,
+          "2026-12-26": 96603.0
         },
         "revenue": {}
       }
@@ -2970,73 +2973,73 @@
       "fees": {
         "Hyperliquid": {
           "1": {
-            "current": 2556136.0,
-            "previous": 2995028.0,
-            "change_pct": -14.65401992902905,
-            "start": "2026-12-25",
-            "end": "2026-12-25"
+            "current": 1634081.0,
+            "previous": 2556136.0,
+            "change_pct": -36.072219944478704,
+            "start": "2026-12-26",
+            "end": "2026-12-26"
           },
           "7": {
-            "current": 19798761.0,
-            "previous": 20318325.0,
-            "change_pct": -2.5571202350587408,
-            "start": "2026-12-19",
-            "end": "2026-12-25"
+            "current": 19194278.0,
+            "previous": 21098940.0,
+            "change_pct": -9.027287626771773,
+            "start": "2026-12-20",
+            "end": "2026-12-26"
           },
           "30": {
-            "current": 108937774.0,
-            "previous": 110620350.0,
-            "change_pct": -1.5210365904645973,
-            "start": "2026-11-26",
-            "end": "2026-12-25"
+            "current": 108365072.0,
+            "previous": 110511851.0,
+            "change_pct": -1.9425780860371278,
+            "start": "2026-11-27",
+            "end": "2026-12-26"
           }
         },
         "Aster": {
           "1": {
-            "current": 151863.0,
-            "previous": 178359.0,
-            "change_pct": -14.85543202193329,
-            "start": "2026-12-25",
-            "end": "2026-12-25"
+            "current": 96603.0,
+            "previous": 151863.0,
+            "change_pct": -36.3880602911835,
+            "start": "2026-12-26",
+            "end": "2026-12-26"
           },
           "7": {
-            "current": 1125781.0,
-            "previous": 1079270.0,
-            "change_pct": 4.309486968043208,
-            "start": "2026-12-19",
-            "end": "2026-12-25"
+            "current": 1074320.0,
+            "previous": 1138303.0,
+            "change_pct": -5.620911128232109,
+            "start": "2026-12-20",
+            "end": "2026-12-26"
           },
           "30": {
-            "current": 5399155.0,
-            "previous": 4944875.0,
-            "change_pct": 9.186885411663592,
-            "start": "2026-11-26",
-            "end": "2026-12-25"
+            "current": 5354631.0,
+            "previous": 4976601.0,
+            "change_pct": 7.59614845554224,
+            "start": "2026-11-27",
+            "end": "2026-12-26"
           }
         }
       },
       "revenue": {
         "Hyperliquid": {
           "1": {
-            "current": 1923417.0,
-            "previous": 2176882.0,
-            "change_pct": -11.643488255220081,
-            "start": "2026-12-25",
-            "end": "2026-12-25"
+            "current": 1297574.0,
+            "previous": 1923417.0,
+            "change_pct": -32.53808196558521,
+            "start": "2026-12-26",
+            "end": "2026-12-26"
           },
           "7": {
-            "current": 14970847.0,
-            "previous": 15410249.0,
-            "change_pct": -2.851362103234023,
-            "start": "2026-12-19",
-            "end": "2026-12-25"
+            "current": 14531116.0,
+            "previous": 15969785.0,
+            "change_pct": -9.008693604829364,
+            "start": "2026-12-20",
+            "end": "2026-12-26"
           },
           "30": {
-            "current": 83236954.0,
-            "previous": 85944555.0,
-            "change_pct": -3.150404350805003,
-            "start": "2026-11-26",
-            "end": "2026-12-25"
+            "current": 82739489.0,
+            "previous": 85907047.0,
+            "change_pct": -3.6871922742263474,
+            "start": "2026-11-27",
+            "end": "2026-12-26"
           }
         },
         "Aster": {
@@ -3044,36 +3047,36 @@
             "current": null,
             "previous": null,
             "change_pct": null,
-            "start": "2026-12-25",
-            "end": "2026-12-25"
+            "start": "2026-12-26",
+            "end": "2026-12-26"
           },
           "7": {
             "current": null,
             "previous": null,
             "change_pct": null,
-            "start": "2026-12-19",
-            "end": "2026-12-25"
+            "start": "2026-12-20",
+            "end": "2026-12-26"
           },
           "30": {
             "current": null,
             "previous": null,
             "change_pct": null,
-            "start": "2026-11-26",
-            "end": "2026-12-25"
+            "start": "2026-11-27",
+            "end": "2026-12-26"
           }
         }
       }
     },
     "errors": [],
     "ecosystem": {
-      "fetched_at": "2026-12-26T06:12:24.960837+00:00",
+      "fetched_at": "2026-12-27T05:59:17.217955+00:00",
       "endpoint": "https://api.hyperliquid.xyz/info",
       "dexes": [
         {
           "name": "xyz",
           "markets": 147,
-          "volume_24h": 370519866.13544506,
-          "open_interest": 4573602376.593055
+          "volume_24h": 183041936.63302,
+          "open_interest": 4598878631.139538
         },
         {
           "name": "flx",
@@ -3114,20 +3117,20 @@
         {
           "name": "para",
           "markets": 34,
-          "volume_24h": 1476645.8724969998,
-          "open_interest": 10034090.670072
+          "volume_24h": 425398.631201,
+          "open_interest": 10070680.077977998
         },
         {
           "name": "mkts",
           "markets": 1,
-          "volume_24h": 33793.73642,
-          "open_interest": 138169.94064
+          "volume_24h": 9686.77556,
+          "open_interest": 138176.60592
         },
         {
           "name": "io",
-          "markets": 29,
-          "volume_24h": 24268538.758769996,
-          "open_interest": 72566902.27126804
+          "markets": 32,
+          "volume_24h": 41042367.185678,
+          "open_interest": 72980367.288002
         }
       ],
       "errors": [],
@@ -3136,49 +3139,49 @@
     "research_sources": [
       {
         "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees.md",
-        "checked_at": "2026-12-26T06:12:27.086251+00:00",
+        "checked_at": "2026-12-27T05:59:19.193938+00:00",
         "sha256": "a64fb441817f94b5a87b0ad3b8fc809b284841b69b89dcf3c9bf6dbb8dfcb161",
         "changed_since_review": true,
         "status": "ok"
       },
       {
         "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-3-builder-deployed-perpetuals.md",
-        "checked_at": "2026-12-26T06:12:27.157457+00:00",
+        "checked_at": "2026-12-27T05:59:19.341559+00:00",
         "sha256": "e73c8809acdca0b0b9ed332bebf104bb241483942f17ade3a8f6c56a7838658a",
         "changed_since_review": true,
         "status": "ok"
       },
       {
         "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/hyperevm.md",
-        "checked_at": "2026-12-26T06:12:27.208118+00:00",
+        "checked_at": "2026-12-27T05:59:19.502196+00:00",
         "sha256": "cf29c276d7c884a2d4a69dff529fbcb29af8cc756c8f3410244b9cfa37fa98e1",
         "changed_since_review": true,
         "status": "ok"
       },
       {
         "url": "https://docs.asterdex.com/aster-chain/overview.md",
-        "checked_at": "2026-12-26T06:12:27.916907+00:00",
+        "checked_at": "2026-12-27T05:59:20.270569+00:00",
         "sha256": "87ebd7176cf93abaf138e14a0c7fa3c129ef2eee0a67d72fdb2b8a63a884ef31",
         "changed_since_review": true,
         "status": "ok"
       },
       {
         "url": "https://docs.asterdex.com/usdaster-token/tokenomics.md",
-        "checked_at": "2026-12-26T06:12:28.174866+00:00",
+        "checked_at": "2026-12-27T05:59:20.854358+00:00",
         "sha256": "e01f56f5994326e824f576dee4f975d7faa50ed85d65c51eec83b12cd3c05411",
         "changed_since_review": true,
         "status": "ok"
       },
       {
         "url": "https://docs.asterdex.com/overview/roadmap.md",
-        "checked_at": "2026-12-26T06:12:28.680910+00:00",
+        "checked_at": "2026-12-27T05:59:21.126181+00:00",
         "sha256": "006c9b496adc5b8308951791dc14f7df02b71004e64047333f64cae14ab0be2a",
         "changed_since_review": true,
         "status": "ok"
       },
       {
         "url": "https://docs.asterdex.com/trading/perpetuals/order-types/hidden-order-and-hidden-position.md",
-        "checked_at": "2026-12-26T06:12:29.200282+00:00",
+        "checked_at": "2026-12-27T05:59:21.696193+00:00",
         "sha256": "edb9d624af672641acddd655f7d1e7ed29e3ae5971e755e7b223b04e9a669ded",
         "changed_since_review": true,
         "status": "ok"
@@ -3188,69 +3191,69 @@
   "snapshots": {
     "Hyperliquid": {
       "protocol": "Hyperliquid",
-      "timestamp": "2026-12-26T06:12:15.567026+00:00",
-      "volume_24h": 4636347469.004048,
-      "volume_7d": 32536026552.89942,
+      "timestamp": "2026-12-27T05:59:07.263469+00:00",
+      "volume_24h": 2056648313.400929,
+      "volume_7d": 31681805115.436768,
       "volume_30d": null,
-      "open_interest": 5561084286.0,
-      "official_open_interest": 6304083411.328637,
-      "tvl": 7183732918.0,
-      "fees_24h": 2556136.0,
-      "fees_7d": 19798761.0,
-      "fees_30d": 108937774.0,
-      "revenue_24h": 1923417.0,
-      "revenue_7d": 14970847.0,
-      "revenue_30d": 83236954.0,
-      "holder_revenue_24h": 1923417.0,
-      "holder_revenue_7d": 14970847.0,
-      "holder_revenue_30d": 83236954.0,
-      "token_price": 69.0,
-      "market_cap": 16210744296.0,
-      "fdv": 65377177445.0,
+      "open_interest": 5603330075.0,
+      "official_open_interest": 6475050459.94326,
+      "tvl": 7150695126.0,
+      "fees_24h": 1634081.0,
+      "fees_7d": 19194278.0,
+      "fees_30d": 108365072.0,
+      "revenue_24h": 1297574.0,
+      "revenue_7d": 14531116.0,
+      "revenue_30d": 82739489.0,
+      "holder_revenue_24h": 1297574.0,
+      "holder_revenue_7d": 14531116.0,
+      "holder_revenue_30d": 82739489.0,
+      "token_price": 68.92,
+      "market_cap": 16203675117.0,
+      "fdv": 65356296984.0,
       "changes": {
         "volume_24h": {
-          "1d": -1.7254841937101293,
-          "7d": -23.38826602813717,
-          "30d": -34.070641638789304
+          "1d": -55.640764046472,
+          "7d": -29.345917563272227,
+          "30d": -51.00702631419338
         },
         "open_interest": {
-          "1d": 0.934291046897427,
-          "7d": 4.282796556118936,
-          "30d": 8.247804081996692
+          "1d": 0.7596682018712348,
+          "7d": 3.9439691146941027,
+          "30d": 8.76132201871678
         },
         "tvl": {
-          "1d": 0.3335561547829713,
-          "7d": 0.6884480856189248,
-          "30d": -0.6018273240521753
+          "1d": -0.4598972759304357,
+          "7d": 0.953471778255818,
+          "30d": -2.4569537023532684
         },
         "fees_24h": {
-          "1d": -14.654019929029044,
-          "7d": -22.26894487227363,
-          "30d": -38.04122269480648
+          "1d": -36.0722199444787,
+          "7d": -27.00315916810956,
+          "30d": -25.95189468108101
         },
         "revenue_24h": {
-          "1d": -11.643488255220081,
-          "7d": -20.5987365427937,
-          "30d": -37.39178581240227
+          "1d": -32.53808196558521,
+          "7d": -25.31109966298376,
+          "30d": -27.713325448639274
         },
         "token_price": {
-          "1d": -2.61366,
-          "7d": 4.5698,
-          "30d": 11.717
+          "1d": -0.17891,
+          "7d": 4.741,
+          "30d": 4.9034
         }
       },
       "derived": {
-        "volume_oi": 0.833712857162771,
-        "fees_volume": 0.0005513253734947294,
-        "revenue_volume": 0.00041485609369419776,
-        "market_cap_30d_revenue_run_rate": 16.229514573539056,
-        "market_cap_30d_holder_revenue_run_rate": 16.229514573539056
+        "volume_oi": 0.36704036454624334,
+        "fees_volume": 0.0007945359395441994,
+        "revenue_volume": 0.0006309168133147163,
+        "market_cap_30d_revenue_run_rate": 16.31997340169698,
+        "market_cap_30d_holder_revenue_run_rate": 16.31997340169698
       },
       "sources": {
         "volume_24h": {
           "provider": "Hyperliquid official API",
           "endpoint": "https://api.hyperliquid.xyz/info",
-          "fetched_at": "2026-12-26T06:12:15.801570+00:00",
+          "fetched_at": "2026-12-27T05:59:07.474525+00:00",
           "scope": "perps_specific",
           "dataset": "metaAndAssetCtxs",
           "methodology": "Default/first Hyperliquid perp dex only (no dex parameter). 24h notional volume is summed across its active assets; official OI is openInterest × markPx. HIP-3 builder-deployed perp dexes are not aggregated.",
@@ -3260,7 +3263,7 @@
         "official_open_interest": {
           "provider": "Hyperliquid official API",
           "endpoint": "https://api.hyperliquid.xyz/info",
-          "fetched_at": "2026-12-26T06:12:15.801570+00:00",
+          "fetched_at": "2026-12-27T05:59:07.474525+00:00",
           "scope": "perps_specific",
           "dataset": "metaAndAssetCtxs",
           "methodology": "Default/first Hyperliquid perp dex only (no dex parameter). 24h notional volume is summed across its active assets; official OI is openInterest × markPx. HIP-3 builder-deployed perp dexes are not aggregated.",
@@ -3270,7 +3273,7 @@
         "tvl": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/protocol/hyperliquid",
-          "fetched_at": "2026-12-26T06:12:18.854477+00:00",
+          "fetched_at": "2026-12-27T05:59:11.870103+00:00",
           "scope": "parent_protocol",
           "dataset": "hyperliquid",
           "methodology": "Latest parent-protocol TVL reported by DefiLlama.",
@@ -3280,7 +3283,7 @@
         "fees_24h": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/summary/fees/hyperliquid-perps?dataType=dailyFees",
-          "fetched_at": "2026-12-26T06:12:18.854490+00:00",
+          "fetched_at": "2026-12-27T05:59:11.870135+00:00",
           "scope": "perps_specific",
           "dataset": "hyperliquid-perps",
           "methodology": "DefiLlama dailyFees for the standalone hyperliquid-perps dataset.",
@@ -3290,7 +3293,7 @@
         "fees_7d": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/summary/fees/hyperliquid-perps?dataType=dailyFees",
-          "fetched_at": "2026-12-26T06:12:18.854496+00:00",
+          "fetched_at": "2026-12-27T05:59:11.870143+00:00",
           "scope": "perps_specific",
           "dataset": "hyperliquid-perps",
           "methodology": "DefiLlama dailyFees for the standalone hyperliquid-perps dataset.",
@@ -3300,7 +3303,7 @@
         "fees_30d": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/summary/fees/hyperliquid-perps?dataType=dailyFees",
-          "fetched_at": "2026-12-26T06:12:18.854499+00:00",
+          "fetched_at": "2026-12-27T05:59:11.870148+00:00",
           "scope": "perps_specific",
           "dataset": "hyperliquid-perps",
           "methodology": "DefiLlama dailyFees for the standalone hyperliquid-perps dataset.",
@@ -3310,7 +3313,7 @@
         "revenue_24h": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/summary/fees/hyperliquid-perps?dataType=dailyRevenue",
-          "fetched_at": "2026-12-26T06:12:18.854502+00:00",
+          "fetched_at": "2026-12-27T05:59:11.870152+00:00",
           "scope": "perps_specific",
           "dataset": "hyperliquid-perps",
           "methodology": "DefiLlama dailyRevenue for the standalone hyperliquid-perps dataset.",
@@ -3320,7 +3323,7 @@
         "revenue_7d": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/summary/fees/hyperliquid-perps?dataType=dailyRevenue",
-          "fetched_at": "2026-12-26T06:12:18.854505+00:00",
+          "fetched_at": "2026-12-27T05:59:11.870156+00:00",
           "scope": "perps_specific",
           "dataset": "hyperliquid-perps",
           "methodology": "DefiLlama dailyRevenue for the standalone hyperliquid-perps dataset.",
@@ -3330,7 +3333,7 @@
         "revenue_30d": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/summary/fees/hyperliquid-perps?dataType=dailyRevenue",
-          "fetched_at": "2026-12-26T06:12:18.854508+00:00",
+          "fetched_at": "2026-12-27T05:59:11.870159+00:00",
           "scope": "perps_specific",
           "dataset": "hyperliquid-perps",
           "methodology": "DefiLlama dailyRevenue for the standalone hyperliquid-perps dataset.",
@@ -3340,7 +3343,7 @@
         "holder_revenue_24h": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/summary/fees/hyperliquid-perps?dataType=dailyHoldersRevenue",
-          "fetched_at": "2026-12-26T06:12:18.854515+00:00",
+          "fetched_at": "2026-12-27T05:59:11.870168+00:00",
           "scope": "perps_specific",
           "dataset": "hyperliquid-perps",
           "methodology": "DefiLlama dailyHoldersRevenue for the standalone hyperliquid-perps dataset.",
@@ -3350,7 +3353,7 @@
         "holder_revenue_7d": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/summary/fees/hyperliquid-perps?dataType=dailyHoldersRevenue",
-          "fetched_at": "2026-12-26T06:12:18.854518+00:00",
+          "fetched_at": "2026-12-27T05:59:11.870171+00:00",
           "scope": "perps_specific",
           "dataset": "hyperliquid-perps",
           "methodology": "DefiLlama dailyHoldersRevenue for the standalone hyperliquid-perps dataset.",
@@ -3360,7 +3363,7 @@
         "holder_revenue_30d": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/summary/fees/hyperliquid-perps?dataType=dailyHoldersRevenue",
-          "fetched_at": "2026-12-26T06:12:18.854520+00:00",
+          "fetched_at": "2026-12-27T05:59:11.870175+00:00",
           "scope": "perps_specific",
           "dataset": "hyperliquid-perps",
           "methodology": "DefiLlama dailyHoldersRevenue for the standalone hyperliquid-perps dataset.",
@@ -3370,7 +3373,7 @@
         "open_interest": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/overview/open-interest",
-          "fetched_at": "2026-12-26T06:12:24.602292+00:00",
+          "fetched_at": "2026-12-27T05:59:16.810067+00:00",
           "scope": "perps_specific",
           "dataset": "open-interest",
           "methodology": "Standardized provider dataset used for cross-protocol OI comparison.",
@@ -3380,7 +3383,7 @@
         "token_price": {
           "provider": "CoinGecko",
           "endpoint": "https://api.coingecko.com/api/v3/coins/markets",
-          "fetched_at": "2026-12-26T06:12:24.804472+00:00",
+          "fetched_at": "2026-12-27T05:59:17.018238+00:00",
           "scope": "token_level",
           "dataset": "coins/markets",
           "methodology": "USD token market data using the configured CoinGecko coin ID.",
@@ -3390,7 +3393,7 @@
         "market_cap": {
           "provider": "CoinGecko",
           "endpoint": "https://api.coingecko.com/api/v3/coins/markets",
-          "fetched_at": "2026-12-26T06:12:24.804472+00:00",
+          "fetched_at": "2026-12-27T05:59:17.018238+00:00",
           "scope": "token_level",
           "dataset": "coins/markets",
           "methodology": "USD token market data using the configured CoinGecko coin ID.",
@@ -3400,7 +3403,7 @@
         "fdv": {
           "provider": "CoinGecko",
           "endpoint": "https://api.coingecko.com/api/v3/coins/markets",
-          "fetched_at": "2026-12-26T06:12:24.804472+00:00",
+          "fetched_at": "2026-12-27T05:59:17.018238+00:00",
           "scope": "token_level",
           "dataset": "coins/markets",
           "methodology": "USD token market data using the configured CoinGecko coin ID.",
@@ -3415,45 +3418,45 @@
     },
     "Aster": {
       "protocol": "Aster",
-      "timestamp": "2026-12-26T06:12:15.567039+00:00",
-      "volume_24h": 1379772927.24,
-      "volume_7d": 9625999270.409998,
+      "timestamp": "2026-12-27T05:59:07.263494+00:00",
+      "volume_24h": 606005153.87,
+      "volume_7d": 9244228654.89,
       "volume_30d": null,
-      "open_interest": 819322603.0,
+      "open_interest": 823747829.0,
       "official_open_interest": null,
-      "tvl": 608682724.0,
-      "fees_24h": 151788.0,
-      "fees_7d": 1125781.0,
-      "fees_30d": 5399155.0,
+      "tvl": 607786250.0,
+      "fees_24h": 84443.0,
+      "fees_7d": 1074320.0,
+      "fees_30d": 5354631.0,
       "revenue_24h": null,
       "revenue_7d": null,
       "revenue_30d": null,
-      "holder_revenue_24h": 141623.0,
-      "holder_revenue_7d": 901671.0,
-      "holder_revenue_30d": 3547893.0,
-      "token_price": 0.398981,
-      "market_cap": 1009210891.0,
-      "fdv": 3082396583.0,
+      "holder_revenue_24h": 125370.0,
+      "holder_revenue_7d": 881297.0,
+      "holder_revenue_30d": 3539662.0,
+      "token_price": 0.397035,
+      "market_cap": 1004585639.0,
+      "fdv": 3068269841.0,
       "changes": {
         "volume_24h": {
-          "1d": -13.449352122396755,
-          "7d": -20.783657171906604,
-          "30d": -36.10052180270293
+          "1d": -56.079356109544065,
+          "7d": -38.64952222464028,
+          "30d": -55.07207211912828
         },
         "open_interest": {
-          "1d": -0.5763572636850609,
-          "7d": -0.22242101927100782,
-          "30d": -26.567637245760867
+          "1d": 0.5401078871493065,
+          "7d": 2.277084891898982,
+          "30d": -27.417575339927104
         },
         "tvl": {
-          "1d": -0.006883736609526068,
-          "7d": 3.2244103493903067,
-          "30d": -14.948173378510068
+          "1d": -0.14728099955076102,
+          "7d": 2.3250368663410517,
+          "30d": -15.152311851317299
         },
         "fees_24h": {
-          "1d": -17.553122148350933,
-          "7d": -23.197814152351555,
-          "30d": -31.4200515067998
+          "1d": -44.36780246132764,
+          "7d": -33.62390837846549,
+          "30d": -29.07287326972181
         },
         "revenue_24h": {
           "1d": null,
@@ -3461,23 +3464,23 @@
           "30d": null
         },
         "token_price": {
-          "1d": -1.4663,
-          "7d": -3.3012,
-          "30d": -20.3316
+          "1d": -0.52635,
+          "7d": -2.2118,
+          "30d": -22.2794
         }
       },
       "derived": {
-        "volume_oi": 1.6840410873420026,
-        "fees_volume": 0.00011000940589813278,
+        "volume_oi": 0.7356682865017906,
+        "fees_volume": 0.0001393436994070758,
         "revenue_volume": null,
         "market_cap_30d_revenue_run_rate": null,
-        "market_cap_30d_holder_revenue_run_rate": 23.704465603481655
+        "market_cap_30d_holder_revenue_run_rate": 23.650696003366047
       },
       "sources": {
         "volume_24h": {
           "provider": "Aster official API",
           "endpoint": "https://fapi.asterdex.com/fapi/v3/ticker/24hr",
-          "fetched_at": "2026-12-26T06:12:16.303823+00:00",
+          "fetched_at": "2026-12-27T05:59:07.946756+00:00",
           "scope": "perps_specific",
           "dataset": "Futures V3 24hr ticker",
           "methodology": "24h quote volume summed across active, non-TEST perpetual markets.",
@@ -3487,7 +3490,7 @@
         "tvl": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/protocol/aster",
-          "fetched_at": "2026-12-26T06:12:23.715770+00:00",
+          "fetched_at": "2026-12-27T05:59:15.922119+00:00",
           "scope": "parent_protocol",
           "dataset": "aster",
           "methodology": "Latest parent-protocol TVL reported by DefiLlama.",
@@ -3497,7 +3500,7 @@
         "fees_24h": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/summary/fees/aster-perps?dataType=dailyFees",
-          "fetched_at": "2026-12-26T06:12:23.715794+00:00",
+          "fetched_at": "2026-12-27T05:59:15.922146+00:00",
           "scope": "perps_specific",
           "dataset": "aster-perps",
           "methodology": "DefiLlama dailyFees for the standalone aster-perps dataset.",
@@ -3507,7 +3510,7 @@
         "fees_7d": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/summary/fees/aster-perps?dataType=dailyFees",
-          "fetched_at": "2026-12-26T06:12:23.715801+00:00",
+          "fetched_at": "2026-12-27T05:59:15.922152+00:00",
           "scope": "perps_specific",
           "dataset": "aster-perps",
           "methodology": "DefiLlama dailyFees for the standalone aster-perps dataset.",
@@ -3517,7 +3520,7 @@
         "fees_30d": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/summary/fees/aster-perps?dataType=dailyFees",
-          "fetched_at": "2026-12-26T06:12:23.715804+00:00",
+          "fetched_at": "2026-12-27T05:59:15.922157+00:00",
           "scope": "perps_specific",
           "dataset": "aster-perps",
           "methodology": "DefiLlama dailyFees for the standalone aster-perps dataset.",
@@ -3527,7 +3530,7 @@
         "holder_revenue_24h": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/summary/fees/aster?dataType=dailyHoldersRevenue",
-          "fetched_at": "2026-12-26T06:12:23.715807+00:00",
+          "fetched_at": "2026-12-27T05:59:15.922160+00:00",
           "scope": "parent_protocol",
           "dataset": "aster",
           "methodology": "Combined parent-protocol holder revenue; may include perps and non-perps products.",
@@ -3537,7 +3540,7 @@
         "holder_revenue_7d": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/summary/fees/aster?dataType=dailyHoldersRevenue",
-          "fetched_at": "2026-12-26T06:12:23.715811+00:00",
+          "fetched_at": "2026-12-27T05:59:15.922165+00:00",
           "scope": "parent_protocol",
           "dataset": "aster",
           "methodology": "Combined parent-protocol holder revenue; may include perps and non-perps products.",
@@ -3547,7 +3550,7 @@
         "holder_revenue_30d": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/summary/fees/aster?dataType=dailyHoldersRevenue",
-          "fetched_at": "2026-12-26T06:12:23.715814+00:00",
+          "fetched_at": "2026-12-27T05:59:15.922168+00:00",
           "scope": "parent_protocol",
           "dataset": "aster",
           "methodology": "Combined parent-protocol holder revenue; may include perps and non-perps products.",
@@ -3557,7 +3560,7 @@
         "open_interest": {
           "provider": "DefiLlama",
           "endpoint": "https://api.llama.fi/overview/open-interest",
-          "fetched_at": "2026-12-26T06:12:24.602300+00:00",
+          "fetched_at": "2026-12-27T05:59:16.810080+00:00",
           "scope": "perps_specific",
           "dataset": "open-interest",
           "methodology": "Standardized provider dataset used for cross-protocol OI comparison.",
@@ -3567,7 +3570,7 @@
         "token_price": {
           "provider": "CoinGecko",
           "endpoint": "https://api.coingecko.com/api/v3/coins/markets",
-          "fetched_at": "2026-12-26T06:12:24.804482+00:00",
+          "fetched_at": "2026-12-27T05:59:17.018258+00:00",
           "scope": "token_level",
           "dataset": "coins/markets",
           "methodology": "USD token market data using the configured CoinGecko coin ID.",
@@ -3577,7 +3580,7 @@
         "market_cap": {
           "provider": "CoinGecko",
           "endpoint": "https://api.coingecko.com/api/v3/coins/markets",
-          "fetched_at": "2026-12-26T06:12:24.804482+00:00",
+          "fetched_at": "2026-12-27T05:59:17.018258+00:00",
           "scope": "token_level",
           "dataset": "coins/markets",
           "methodology": "USD token market data using the configured CoinGecko coin ID.",
@@ -3587,7 +3590,7 @@
         "fdv": {
           "provider": "CoinGecko",
           "endpoint": "https://api.coingecko.com/api/v3/coins/markets",
-          "fetched_at": "2026-12-26T06:12:24.804482+00:00",
+          "fetched_at": "2026-12-27T05:59:17.018258+00:00",
           "scope": "token_level",
           "dataset": "coins/markets",
           "methodology": "USD token market data using the configured CoinGecko coin ID.",
